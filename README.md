@@ -14,7 +14,7 @@ All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integr
 
 - Nagios Core 4 or Icinga 2 (config checked on Nagios Core 4.5.12 and Icinga 2.16.6).
 - The monitoring server can reach `https://www.kwtsms.com`.
-- A kwtSMS account with API access. [Sign up free](https://www.kwtsms.com/signup/).
+- A kwtSMS account with API access. [Sign up free](https://www.kwtsms.com/cportal/signup/?utm_source=nagios&utm_medium=readme&utm_campaign=integrations).
 
 ## 1. Install kwtsms-cli
 
