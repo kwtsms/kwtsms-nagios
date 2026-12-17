@@ -75,6 +75,10 @@ Nagios logs a failed notification command with its exit code in `nagios.log`; Ic
 command by hand as the monitoring user (step 2) to see the kwtSMS error and its fix, for example `ERR003` (wrong API
 login), `ERR010` (zero balance), `ERR024` (server IP not in your kwtSMS API IP whitelist).
 
+Nagios and Icinga 2 do not show the kwtSMS answer. To keep one line per send with the credits charged and the message
+ID, add `log_file = "/var/log/kwtsms/kwtsms-cli.log"` to the config file and create the folder for the monitoring
+user: `sudo install -d -o nagios -g nagios /var/log/kwtsms` (Icinga 2: `icinga`).
+
 ## Support
 
 Help: https://www.kwtsms.com/support.html | FAQ: https://www.kwtsms.com/faq/ | support@kwtsms.com
